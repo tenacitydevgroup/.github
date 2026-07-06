@@ -5,7 +5,7 @@
 Service-Disabled Veteran-Owned Small Business (SDVOSB) delivering custom software development, web & mobile applications, and technical consulting from the Fort Meade corridor.
 
 ```
-NAICS   541511 · 541512 · 541519 · 541330
+NAICS   541511 · 541512 · 541519
 STATUS  SDVOSB (SBA VetCert)
 LOC     Howard County, Maryland
 ```
